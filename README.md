@@ -1,4 +1,4 @@
-# 🚀 Ryana
+# ⭐ Ryana
 
 >"O laboratório técnico de Ryana, onde a exploração de novas tecnologias encontra a prática para criar aplicações escaláveis e eficientes.".
 
